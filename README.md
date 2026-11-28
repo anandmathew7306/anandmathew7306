@@ -42,8 +42,6 @@ Day to day I work on platform networking, observability, backup and recovery, an
   </tr>
 </table>
 
----
-
 ### 🏆 Certifications
 
 <p align="center">
@@ -69,7 +67,6 @@ Day to day I work on platform networking, observability, backup and recovery, an
 </p>
 
 
----
 
 <br />
 
