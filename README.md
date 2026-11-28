@@ -47,31 +47,31 @@ Day to day I work on platform networking, observability, backup and recovery, an
 ### 🏆 Certifications
 
 <p align="center">
-  <a href="https://www.credly.com/badges/34ee7a75-1f8e-462b-881d-9386d0c24ebd"><img src="assets/badges/rhcsa-openshift.svg" alt="rhcsa-openshift" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/5b46e92c-85e2-4128-bf23-ea875b66ca0d"><img src="assets/badges/cka.svg" alt="cka" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/5add5238-6d8c-4280-9333-4765cf392bb3"><img src="assets/badges/aws-saa.svg" alt="aws-saa" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/6131055e-e85e-4c73-950b-a4de26249e1c"><img src="assets/badges/terraform.svg" alt="terraform" /></a>
+  <a href="https://www.credly.com/badges/34ee7a75-1f8e-462b-881d-9386d0c24ebd"><img src="assets/badges/rhcsa-openshift.svg" alt="rhcsa-openshift" height="19" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/5b46e92c-85e2-4128-bf23-ea875b66ca0d"><img src="assets/badges/cka.svg" alt="cka" height="19" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/5add5238-6d8c-4280-9333-4765cf392bb3"><img src="assets/badges/aws-saa.svg" alt="aws-saa" height="19" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/6131055e-e85e-4c73-950b-a4de26249e1c"><img src="assets/badges/terraform.svg" alt="terraform" height="19" /></a>
 </p>
 
 <p align="center">
-  <a href="https://learn.microsoft.com/en-us/users/anandmathew-8197/credentials/e72d153a19b89792"><img src="assets/badges/azure.svg" alt="azure" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/b647c914-dd1b-453b-99df-2c397498eb86"><img src="assets/badges/rhce.svg" alt="rhce" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/fa8fcd2f-a31c-4142-83be-55fd54891409"><img src="assets/badges/rhcsa.svg" alt="rhcsa" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/7b07de73-92d6-427e-8d27-521db09867ee"><img src="assets/badges/rhce-ansible.svg" alt="rhce-ansible" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/a334aaea-68dc-4a29-b941-ae6c29d6ead0"><img src="assets/badges/rhcsa-adv-ansible.svg" alt="rhcsa-adv-ansible" /></a>
+  <a href="https://learn.microsoft.com/en-us/users/anandmathew-8197/credentials/e72d153a19b89792"><img src="assets/badges/azure.svg" alt="azure" height="19" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/b647c914-dd1b-453b-99df-2c397498eb86"><img src="assets/badges/rhce.svg" alt="rhce" height="19" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/fa8fcd2f-a31c-4142-83be-55fd54891409"><img src="assets/badges/rhcsa.svg" alt="rhcsa" height="19" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/7b07de73-92d6-427e-8d27-521db09867ee"><img src="assets/badges/rhce-ansible.svg" alt="rhce-ansible" height="19" /></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/a334aaea-68dc-4a29-b941-ae6c29d6ead0"><img src="assets/badges/rhcsa-adv-ansible.svg" alt="rhcsa-adv-ansible" height="19" /></a>
 </p>
 
 
 ---
 
-### 🤝 Connect
+<br />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anandmathew98"><img src="assets/badges/linkedin.svg" alt="linkedin" height="40" /></a>
