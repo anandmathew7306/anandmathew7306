@@ -44,6 +44,8 @@ Day to day I work on platform networking, observability, backup and recovery, an
 
 ### 🏆 Certifications
 
+<br />
+
 <p align="center">
   <a href="https://www.credly.com/badges/34ee7a75-1f8e-462b-881d-9386d0c24ebd"><img src="assets/badges/rhcsa-openshift.svg" alt="rhcsa-openshift" height="19" /></a>
   &nbsp;
@@ -52,9 +54,7 @@ Day to day I work on platform networking, observability, backup and recovery, an
   <a href="https://www.credly.com/badges/5add5238-6d8c-4280-9333-4765cf392bb3"><img src="assets/badges/aws-saa.svg" alt="aws-saa" height="19" /></a>
   &nbsp;
   <a href="https://www.credly.com/badges/6131055e-e85e-4c73-950b-a4de26249e1c"><img src="assets/badges/terraform.svg" alt="terraform" height="19" /></a>
-</p>
-
-<p align="center">
+  <br />
   <a href="https://learn.microsoft.com/en-us/users/anandmathew-8197/credentials/e72d153a19b89792"><img src="assets/badges/azure.svg" alt="azure" height="19" /></a>
   &nbsp;
   <a href="https://www.credly.com/badges/b647c914-dd1b-453b-99df-2c397498eb86"><img src="assets/badges/rhce.svg" alt="rhce" height="19" /></a>
