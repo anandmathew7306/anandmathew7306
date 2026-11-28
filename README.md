@@ -73,5 +73,7 @@ Day to day I work on platform networking, observability, backup and recovery, an
 <p align="center">
   <a href="https://www.linkedin.com/in/anandmathew98"><img src="assets/badges/linkedin.svg" alt="linkedin" height="40" /></a>
   &nbsp;
-  <a href="https://www.credly.com/users/anand_mathew"><img src="assets/badges/credly.svg" alt="credly" height="40" /></a>
+  <a href="https://www.credly.com/users/anand98"><img src="assets/badges/credly.svg" alt="credly" height="40" /></a>
+  &nbsp;
+  <a href="https://anandmathew7306.github.io"><img src="assets/badges/website.svg" alt="website" height="40" /></a>
 </p>
